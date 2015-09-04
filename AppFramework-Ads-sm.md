@@ -15,3 +15,7 @@ Class contains methods to send data to the Facebook Ads Platform.
 Class contains methods to send data to the Google Ads Platform and the Google AdServer Platform
 
 ![AdWords methods](http://labs.avilanpardo.com/images/ADW.png)
+
+## Dtx.js (Dataxu)
+Class that contains methods to send data to the Dataxu Platform and it partners.
+
