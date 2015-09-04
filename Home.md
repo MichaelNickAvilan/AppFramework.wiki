@@ -43,20 +43,20 @@ Your analytics platform: Provides the user behavior measurement and a second evi
 
 ### Media advertising providers
 Many of the media purchases are based on results (pay per acquisition), to understand this campaign behavior and detect any anomaly with the advertising report vs your company system and your analytics system is necessary that your developers follow the steps:
-### Installs the AppFramework Ads libraries
-Activate the Google Analytics behavior registering your analytics ID. If you have Adobe Reports and Analytics activate the behavior registering the registering your suite ID
-Register the variable implemented on your destiny URLs, and activate the Campaign Monitor
-Register your tags on the TagsModel and activate the TaggingEngine
-Report to your system the media, media detail and description provided by the Campaign Monitor
-Dispatch the conversion tags using the Tagging Engine
+* Installs the AppFramework Ads libraries
+* Activate the Google Analytics behavior registering your analytics ID. If you have Adobe Reports and Analytics activate the behavior registering the registering your suite ID
+* Register the variable implemented on your destiny URLs, and activate the Campaign Monitor
+* Register your tags on the TagsModel and activate the TaggingEngine
+* Report to your system the media, media detail and description provided by the Campaign Monitor
+* Dispatch the conversion tags using the Tagging Engine
 
 At the end of this document we provide an example of implementation of a basic form using the AppFramework libraries to measure digital campaigns, user behavior and dispatch events to Google Analytics and Adobe Reports and Analytics. 
 
 ### Your internal system
 To measure your campaigns and know what is more effective in order to achieve your company business goals, is recommendable to add three more fields in your internal database:
-Medium
-Medium Detail
-Description
+* Medium
+* Medium Detail
+* Description
 
 This fields will help you to find very relevant information about how to leverage the performance of your digital advertising campaigns and build your attribution model.
 
@@ -64,3 +64,13 @@ This fields will help you to find very relevant information about how to leverag
 
 ## AppFramework
 The AppFramework provides a full set of JavaScript libraries that can be used to build dynamic web applications, improve the performance of an existent web site, connect with analytics platforms, install tags of advertising platforms and connect with third parties platforms. The AppFramework has the following structure:
+
+**Framework directory:**
+* Ads: Provides all the functionality to connect with analytics platforms, install digital advertising tags, implements the CampaignMonitor cookie manager and the TagsManager Engine
+* Business: Provides a subset of libraries to load external data sources and connect with server services
+* Control: Centralize the AppFramework events, provide a central methods to dispatch and add listeners
+* Extensions: Has a subset of libraries to provide additional functionality to the Framework. the unique extension included in this version it the Sales Force Exact Target Extension
+* Interface: Provides the functionality to create DOM elements dynamically
+* Models: Centralizes information of the application
+* Utils: Additional libraries to perform logic to be used for the different packages of the AppFramework
+
