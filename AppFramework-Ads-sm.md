@@ -19,3 +19,4 @@ Class contains methods to send data to the Google Ads Platform and the Google Ad
 ## Dtx.js (Dataxu)
 Class that contains methods to send data to the Dataxu Platform and it partners.
 
+![Dataxu Methods](http://labs.avilanpardo.com/images/DTX.png)
