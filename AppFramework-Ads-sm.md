@@ -24,3 +24,9 @@ Class that contains methods to send data to the Dataxu Platform and it partners.
 ## MMth.js (MediaMath)
 Class contains methods to send data to the Media Math Platform
 ![MediaMath Methods](http://labs.avilanpardo.com/images/MMTH.png)
+
+## Yht.js (Yahoo)
+This file definess all the events that rules the Yahoo tags dispatch process
+
+![Yahoo Ads Methods](http://labs.avilanpardo.com/images/YHOO.png)
+
