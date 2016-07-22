@@ -16,8 +16,8 @@ Methods:
 5. propertyExists
 
 ### HGroup ussage
-`
-var hg=Containers.HGroup(
+
+  var hg=Containers.HGroup(
   'container_div'
   [
     { 
@@ -29,7 +29,7 @@ var hg=Containers.HGroup(
       className:'css class', change:callback
     }
   ]
-);`
+  );
 
 ##Supported Form Fields
 * TEXT
