@@ -16,9 +16,9 @@ Methods:
 5. propertyExists
 
 ### HGroup ussage
+The following code creates an horizontal container with two texfields.
 
-`
-var hg=Containers.HGroup(
+`var hg=Containers.HGroup(
   "container_div2"
    [
     { 
