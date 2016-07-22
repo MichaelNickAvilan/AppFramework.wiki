@@ -18,7 +18,8 @@ Methods:
 ### HGroup ussage
 The following code creates an horizontal container with two texfields.
 
-`var hg=Containers.HGroup(
+```
+var hg=Containers.HGroup(
   "container_div2"
    [
     { 
@@ -31,7 +32,7 @@ The following code creates an horizontal container with two texfields.
     }
   ]
   );
-`
+```
 
 ##Supported Form Fields
 * TEXT
