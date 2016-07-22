@@ -87,7 +87,7 @@ Is an array of objects. The object params are:
 4. required: String
 5. type: "DATERANGE"
 
-## DATERANGE object params:
+## DATERANGERESTRICT object params:
 1. fieldId: String
 2. name: String
 3. order: Number
@@ -95,3 +95,19 @@ Is an array of objects. The object params are:
 5. from: DATE
 6. to: DATE
 6. type: "DATERANGERESTRICT"
+
+## FILE object params:
+1. config: Object
+2. fieldId: String
+3. name: String
+4. order: Number
+5. required: String
+6. type: "DATERANGERESTRICT"
+
+### The config object
+params:
+* type
+The allowed types are:
+* IMAGE
+* OFFICE
+* PDF
