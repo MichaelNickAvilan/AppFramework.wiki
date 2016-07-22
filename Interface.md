@@ -16,19 +16,31 @@ Methods:
 5. propertyExists
 
 ### HGroup ussage
-`'var hg=Containers.HGroup(`
-  `"container_div2`
-  `[`
-    `{ `
-      `id:'textField1_txt', props:[], readonly:false, placeholder:'Some text', restrict:'', val:'custom value',`
-      `className:'css class', change:callback`
-    `}`
-    `{` 
-      `id:'textField1_txt', props:[], readonly:false, placeholder:'Some text', restrict:'', val:'custom value', `   
-      `className:'css class', change:callback`
-    `}`
- `]`
-  `);'`
+`'var hg=Containers.HGroup(
+
+  "container_div2
+
+  [
+
+    { 
+
+      id:'textField1_txt', props:[], readonly:false, placeholder:'Some text', restrict:'', val:'custom value',
+
+      className:'css class', change:callback
+
+    }
+
+    {
+
+      id:'textField1_txt', props:[], readonly:false, placeholder:'Some text', restrict:'', val:'custom value', 
+   
+      className:'css class', change:callback
+
+    }
+
+ `]
+
+  );'`
 
 ##Supported Form Fields
 * TEXT
