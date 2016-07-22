@@ -2,6 +2,34 @@
 The Interface classes, allows the developers to create Interfaces using simple javascript objects. The core class is Container.
 
 ##Container
+Methods:
+1. HGroup. The propertied needed to create en horizontal group are:
+* $id: String: The id of the HBox
+* $childs: Array: Array of objects
+* $props: Array: Array of inline CSS props
+* $container: String: Id of the HTML container to render th HBox
+* $click: :Method: Click callback method
+* $class: String: CSS Class
+2. VGroup
+3. Canvas
+4. addElement
+5. propertyExists
+
+### HGroup ussage
+`
+var hg=Containers.HGroup(
+  'container_div'
+  [
+    { 
+      id:'textField1_txt', props:[], readonly:false, placeholder:'Some text', restrict:'', val:'custom value',    
+      className:'css class', change:callback
+    }
+    { 
+      id:'textField1_txt', props:[], readonly:false, placeholder:'Some text', restrict:'', val:'custom value',    
+      className:'css class', change:callback
+    }
+  ]
+);`
 
 ##Supported Form Fields
 * TEXT
