@@ -52,8 +52,46 @@
 
 ### The COMBO options array:
 Is an array of objects. The object params are:
-1.  name
+1. name
 2. value
 
 ## PHONE object params:
+1. country: String 
+1. fieldId: String
+2. name: String
+3. order: Number
+4. required: String
+5. type: "PHONE"
 
+### Supported countries
+* Country: Colombia, Value: CO
+* Country: United States, Value: US
+* Country: Panamá, Value: PA
+* Country: Costa Rica, Value: CR
+* Country: Paraguay, Value: PY
+* Country: Chile, Value: CL
+* Country: Brasil, Value: BR
+* Country: Argentina, Value: ARG
+
+## DATE
+1. fieldId: String
+2. name: String
+3. order: Number
+4. required: String
+5. type: "DATE"
+
+## DATERANGE object params:
+1. fieldId: String
+2. name: String
+3. order: Number
+4. required: String
+5. type: "DATERANGE"
+
+## DATERANGE object params:
+1. fieldId: String
+2. name: String
+3. order: Number
+4. required: String
+5. from: DATE
+6. to: DATE
+6. type: "DATERANGERESTRICT"
